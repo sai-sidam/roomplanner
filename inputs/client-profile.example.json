@@ -1,0 +1,13 @@
+{
+  "householdSize": 4,
+  "children": true,
+  "pets": false,
+  "seniors": false,
+  "workFromHome": true,
+  "hostingFrequency": "medium",
+  "storagePriority": "high",
+  "maintenanceTolerance": "medium",
+  "preferredStyles": ["japandi", "modern warm"],
+  "avoidStyles": ["industrial"],
+  "notes": "Need clutter-free setup and a calm evening ambience."
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sofa_001",
+    "title": "3-Seater Linen Sofa",
+    "content": "Warm beige linen sofa with medium-firm cushioning and wooden legs.",
+    "tags": ["sofa", "living room", "beige", "modern warm"]
+  },
+  {
+    "id": "rug_019",
+    "title": "Handwoven Neutral Rug",
+    "content": "Low-pile rug in taupe and ivory tones, suitable for hot climates.",
+    "tags": ["rug", "neutral", "cool palette", "hyderabad"]
+  },
+  {
+    "id": "light_010",
+    "title": "Warm LED Floor Lamp",
+    "content": "3000K warm LED floor lamp with glare-free diffuser.",
+    "tags": ["lighting", "ambient", "warm led"]
+  }
+]

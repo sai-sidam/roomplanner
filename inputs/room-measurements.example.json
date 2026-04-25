@@ -1,0 +1,8 @@
+{
+  "lengthFt": 18,
+  "widthFt": 12,
+  "heightFt": 10,
+  "doors": 1,
+  "windows": 2,
+  "fixedElements": ["tv-point-on-east-wall", "balcony-door-north"]
+}
